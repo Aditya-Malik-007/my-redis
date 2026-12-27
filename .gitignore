@@ -1,1 +1,12 @@
-server
+# Compiled executables
+/server
+*.out
+
+# Object files
+*.o
+
+# Build directories
+build/
+
+# Editor settings
+.vscode/
